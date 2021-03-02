@@ -26,6 +26,9 @@ where **x**  is e vector of features and **Theta** a vector of parameters
 > ![Gradient Descent](https://github.com/silahi/deeplearningalgos/blob/images/LinearRegressionImages/gradient_descent.PNG)
 where **alpha** is the **learning rate**
 
+* **For a single training example**
+
+> ![Single training example](https://github.com/silahi/deeplearningalgos/blob/images/LinearRegressionImages/single_theta.PNG) 
 ***
 
 ## 2. Logistic Regression (binary logistic regression)
